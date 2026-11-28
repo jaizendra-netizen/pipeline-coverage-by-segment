@@ -1,0 +1,10 @@
+{
+  "name": "pipeline-coverage-by-segment",
+  "description": "Go command line tool and library: pipeline coverage (open pipeline over quota left) per segment, the gap to your target multiple and a status.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
